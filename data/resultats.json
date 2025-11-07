@@ -1,0 +1,41 @@
+[
+  {
+    "nom": "BRANI",
+    "prenom": "Wa",
+    "notes": {
+      "pc": 10.0,
+      "math": 12.0,
+      "info": 17.0
+    },
+    "id": 3,
+    "moyenne": 13.0,
+    "mention": "Assez Bien",
+    "rang": 1
+  },
+  {
+    "nom": "ALI",
+    "prenom": "You",
+    "notes": {
+      "pc": 10.0,
+      "math": 12.0,
+      "info": 15.0
+    },
+    "id": 1,
+    "moyenne": 12.33,
+    "mention": "Assez Bien",
+    "rang": 2
+  },
+  {
+    "nom": "MHT",
+    "prenom": "Issa",
+    "notes": {
+      "pc": 13.0,
+      "math": 10.0,
+      "info": 14.0
+    },
+    "id": 2,
+    "moyenne": 12.33,
+    "mention": "Assez Bien",
+    "rang": 3
+  }
+]
